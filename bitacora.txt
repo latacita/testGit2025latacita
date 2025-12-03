@@ -9,3 +9,8 @@
  01     clone
  02     edit
  03     add + commit
+ 04     branch RamaA
+ 05     branch RamaB
+ 06     checkout RamaA
+ 07     edit
+ 08     add + commit
