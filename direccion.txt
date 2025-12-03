@@ -1,6 +1,6 @@
 Centro: Facultad de Ciencias
-Calle: Avda. Los Castros 
+Calle: Avda Los Castros 
 Número: S/N
 CP: 39005
 Ciudad: Santander
-Provincia: Santander
+Provincia: Cantabria 
