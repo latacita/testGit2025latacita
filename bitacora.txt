@@ -26,3 +26,15 @@
         edit direccion.txt           Se elige RamaB. 
         add + commit                                      
  15     add + commit
+ 16     branch RamaC
+ 17     checkout RamaC                
+ 18     edit                         
+ 19     branch RamaD                  No existe la remota
+        push origin RamaD --set-upstream
+        checkout RamaD                Al partir desde RamaC, no se pierden 
+                                      los cambios en direccion.txt. No es 
+                                      necesario el stash.
+ 20     edit                          Se crea el fichero porque no existe
+ 21     add + commit
+ 22     checkout RamaC
+ 23     add + commit
