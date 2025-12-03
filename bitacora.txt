@@ -9,3 +9,6 @@
  01     clone
  02     edit
  03     add + commit
+ 09     checkout RamaB
+ 10     edit
+ 11     add + commit
