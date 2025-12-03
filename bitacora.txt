@@ -17,3 +17,12 @@
  09     checkout RamaB
  10     edit
  11     add + commit
+ 12     checkout master
+ 13     merge RamaA                  Fusión por fast-foward  
+ 14     merge RamaB                  Fusión recursiva
+                                     Surgen conflictos en la bitacora y 
+                                     direccion. 
+        edit bitacora.txt            Se aceptan ambos cambios. 
+        edit direccion.txt           Se elige RamaB. 
+        add + commit                                      
+ 15     add + commit
