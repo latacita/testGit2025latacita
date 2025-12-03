@@ -38,3 +38,12 @@
  21     add + commit
  22     checkout RamaC
  23     add + commit
+ 24     checkout master
+ 25                                   La fusión sería por fast-forward, porque en 
+                                      este punto, el último commit de master es 
+                                      Paso 15, que está justo detrás de Paso 23, 
+                                      que es el último commit de RamaC. 
+ 26     merge RamaD
+ 27     merge RamaC
+ 28     tag Conseguido
+ 29     add + commit                              
